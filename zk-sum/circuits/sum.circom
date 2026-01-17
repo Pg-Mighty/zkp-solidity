@@ -5,6 +5,7 @@ template SumProduct(){
     signal input b;
     signal output  sum;
     signal output product;
+
     sum <== a + b;
     product <== a * b;
 
